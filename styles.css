@@ -1,0 +1,44 @@
+.base {
+
+    background: #000000;
+    background: linear-gradient(270deg, rgba(0, 0, 0, 0.93) 15%, rgba(52, 47, 105, 0.93) 30%, rgba(69, 64, 133, 0.93) 45%, rgba(88, 80, 181, 0.93) 60%);
+
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+
+
+
+}
+
+.imagen img {
+
+    height: 75px;
+    width: 45xp;
+
+}
+
+* {
+    margin: 0;
+}
+
+.cuerpo img {
+
+    width: 100%;
+    height: 30%;
+
+}
+
+.texto {
+
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+font-size: 80px;
+background-color: color(from color srgb r g b);
+
+}
